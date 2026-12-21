@@ -77,7 +77,7 @@ class Daren:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌾 <a href="https://github.com/DarenAnanta/UAS-Mobile">SugarCane Manager</a></h4>
+      <h4>🌾 <a href="https://github.com/DarenAnanta/sugarcane-manager">SugarCane Manager</a></h4>
       <sub>Software engineering</sub><br/>
       Farm management app: plantation blocks, harvest records, weather-based harvest advice and printable PDF reports.<br/><br/>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
@@ -85,7 +85,7 @@ class Daren:
       <img src="https://img.shields.io/badge/OpenWeatherMap-EB6E4B?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4>🎮 <a href="https://github.com/DarenAnanta/game_app">Game Catalog</a></h4>
+      <h4>🎮 <a href="https://github.com/DarenAnanta/flutter-game-catalog">Game Catalog</a></h4>
       <sub>Software engineering</sub><br/>
       Browse free-to-play games from the FreeToGame API, structured with MVVM and typed JSON models.<br/><br/>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
@@ -101,10 +101,10 @@ class Daren:
 
 | Topic | Repositories |
 |---|---|
-| Layout | [Column_Row](https://github.com/DarenAnanta/Column_Row) · [row_and_column](https://github.com/DarenAnanta/row_and_column) · [Alignment](https://github.com/DarenAnanta/Alignment) · [demo_flexsible](https://github.com/DarenAnanta/demo_flexsible) · [demo_sizedbox](https://github.com/DarenAnanta/demo_sizedbox) · [dome_gridview](https://github.com/DarenAnanta/dome_gridview) |
-| Navigation | [demo_navigasi_pageroute](https://github.com/DarenAnanta/demo_navigasi_pageroute) · [demo_navigasi_nemedroute](https://github.com/DarenAnanta/demo_navigasi_nemedroute) |
-| State | [tasbih_app](https://github.com/DarenAnanta/tasbih_app) · [tasbih_getx](https://github.com/DarenAnanta/tasbih_getx) |
-| APIs & device | [flutter_crud_api](https://github.com/DarenAnanta/flutter_crud_api) · [lokasi_flutter](https://github.com/DarenAnanta/lokasi_flutter) |
+| Layout | [flutter-row-column](https://github.com/DarenAnanta/flutter-row-column) · [flutter-alignment](https://github.com/DarenAnanta/flutter-alignment) · [flutter-flexible-expanded](https://github.com/DarenAnanta/flutter-flexible-expanded) · [flutter-sizedbox-spacer](https://github.com/DarenAnanta/flutter-sizedbox-spacer) · [flutter-listview-api](https://github.com/DarenAnanta/flutter-listview-api) |
+| Navigation | [flutter-navigation-push-pop](https://github.com/DarenAnanta/flutter-navigation-push-pop) · [flutter-named-route-arguments](https://github.com/DarenAnanta/flutter-named-route-arguments) |
+| State | [tasbih-stateful](https://github.com/DarenAnanta/tasbih-stateful) · [tasbih-getx](https://github.com/DarenAnanta/tasbih-getx) |
+| APIs | [flutter-crud-api](https://github.com/DarenAnanta/flutter-crud-api) |
 
 </details>
 
