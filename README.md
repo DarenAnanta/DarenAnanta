@@ -58,21 +58,21 @@ class Daren:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>✋ <a href="https://github.com/DarenAnanta/hand-gesture-cnn">Hand Gesture CNN</a></h4>
-      <sub>Computer vision</sub><br/>
-      10-class hand gesture classifier trained on LeapGestRecog, with a real-time webcam demo.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>📈 Demand Forecasting AI <sub>🔒 private</sub></h4>
+      <h4>📈 <a href="https://github.com/DarenAnanta/demand-forecasting-ai">Demand Forecasting AI</a></h4>
       <sub>Data science · ML engineering</sub><br/>
       8 forecasting models with walk-forward, point-in-time evaluation and inventory policy simulation on UCI Online Retail.<br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>✋ <a href="https://github.com/DarenAnanta/hand-gesture-cnn">Hand Gesture CNN</a></h4>
+      <sub>Computer vision</sub><br/>
+      10-class hand gesture classifier trained on LeapGestRecog, with a real-time webcam demo.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
     </td>
   </tr>
   <tr>
