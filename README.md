@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/DarenAnanta">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+%26+Computer+Vision;Data+Science+%26+Data+Mining;AI+Engineering%3A+from+model+to+product;Software+Engineering+on+the+side;Outside+of+code%2C+I+run+%F0%9F%8F%83" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+%26+Computer+Vision;Data+Science+%26+Data+Mining;AI+Engineering%3A+from+model+to+product;Software+Engineering+on+the+side;Currently+learning+Rust+%F0%9F%A6%80;Outside+of+code%2C+I+run+%F0%9F%8F%83" alt="Typing intro" />
   </a>
 </p>
 
@@ -25,10 +25,11 @@ and I also build the software around the models — APIs, dashboards and apps �
 
 ```python
 class Daren:
-    focus   = ["Machine Learning", "Computer Vision", "Data Science"]
-    also    = ["Data Mining", "AI Engineering", "Software Engineering"]
-    toolbox = ["Python", "TensorFlow", "scikit-learn", "OpenCV"]
-    hobby   = "Running 🏃"
+    focus    = ["Machine Learning", "Computer Vision", "Data Science"]
+    also     = ["Data Mining", "AI Engineering", "Software Engineering"]
+    toolbox  = ["Python", "TensorFlow", "scikit-learn", "OpenCV"]
+    learning = "Rust 🦀"
+    hobby    = "Running 🏃"
 ```
 
 **What I work on**
@@ -48,7 +49,9 @@ class Daren:
   <b>Software & AI engineering</b><br/>
   <img src="https://skillicons.dev/icons?i=fastapi,dart,flutter,java,php&theme=dark" alt="Software engineering" /><br/><br/>
   <b>Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux&theme=dark" alt="Tools" /><br/><br/>
+  <b>Currently learning</b><br/>
+  <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" />
 </p>
 
 ---
@@ -67,6 +70,17 @@ class Daren:
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
     </td>
     <td width="50%" valign="top">
+      <h4>🐜 <a href="https://github.com/DarenAnanta/aco-tebu">ACO Tebu</a></h4>
+      <sub>Optimization · undergraduate thesis</sub><br/>
+      Ant Colony Optimization for smallholder sugarcane haul routes to PG Prajekan, minimising rendemen loss. FastAPI web app with map, Gantt chart and 85 tests.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>✋ <a href="https://github.com/DarenAnanta/hand-gesture-cnn">Hand Gesture CNN</a></h4>
       <sub>Computer vision</sub><br/>
       10-class hand gesture classifier trained on LeapGestRecog, with a real-time webcam demo.<br/><br/>
@@ -74,8 +88,6 @@ class Daren:
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>🌾 <a href="https://github.com/DarenAnanta/sugarcane-manager">SugarCane Manager</a></h4>
       <sub>Software engineering</sub><br/>
@@ -83,14 +95,6 @@ class Daren:
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
       <img src="https://img.shields.io/badge/REST_API-0f2027?style=flat-square" />
       <img src="https://img.shields.io/badge/OpenWeatherMap-EB6E4B?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎮 <a href="https://github.com/DarenAnanta/flutter-game-catalog">Game Catalog</a></h4>
-      <sub>Software engineering</sub><br/>
-      Browse free-to-play games from the FreeToGame API, structured with MVVM and typed JSON models.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/MVVM-203a43?style=flat-square" />
-      <img src="https://img.shields.io/badge/json__serializable-2c5364?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -104,7 +108,7 @@ class Daren:
 | Layout | [flutter-row-column](https://github.com/DarenAnanta/flutter-row-column) · [flutter-alignment](https://github.com/DarenAnanta/flutter-alignment) · [flutter-flexible-expanded](https://github.com/DarenAnanta/flutter-flexible-expanded) · [flutter-sizedbox-spacer](https://github.com/DarenAnanta/flutter-sizedbox-spacer) · [flutter-listview-api](https://github.com/DarenAnanta/flutter-listview-api) |
 | Navigation | [flutter-navigation-push-pop](https://github.com/DarenAnanta/flutter-navigation-push-pop) · [flutter-named-route-arguments](https://github.com/DarenAnanta/flutter-named-route-arguments) |
 | State | [tasbih-stateful](https://github.com/DarenAnanta/tasbih-stateful) · [tasbih-getx](https://github.com/DarenAnanta/tasbih-getx) |
-| APIs | [flutter-crud-api](https://github.com/DarenAnanta/flutter-crud-api) |
+| APIs | [flutter-crud-api](https://github.com/DarenAnanta/flutter-crud-api) · [flutter-game-catalog](https://github.com/DarenAnanta/flutter-game-catalog) |
 
 </details>
 
@@ -113,8 +117,8 @@ class Daren:
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DarenAnanta&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=36BCF7&icon_color=36BCF7" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarenAnanta&layout=compact&theme=tokyonight&hide_border=true&hide=c%2B%2B,cmake,c,swift,html,objective-c&title_color=36BCF7" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DarenAnanta&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&custom_title=GitHub%20Stats&title_color=36BCF7&icon_color=36BCF7" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarenAnanta&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,tex,c%2B%2B,cmake,c,swift,html,objective-c&title_color=36BCF7" alt="Top languages" />
 </p>
 
 <p align="center">
